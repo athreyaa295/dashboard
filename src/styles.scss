@@ -1,0 +1,63 @@
+/* ──────────────────────────────────────────────────────────
+   Global Styles  –  Task Manager Dashboard
+   ────────────────────────────────────────────────────────── */
+
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* CSS Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', Roboto, "Helvetica Neue", sans-serif;
+  background: #f3f4f6;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 3px;
+}
+
+/* Utility */
+button {
+  font-family: inherit;
+}
+
+a {
+  font-family: inherit;
+}
+
+/* Sidenav Overrides */
+.mat-drawer-container {
+  background-color: transparent !important;
+}
+
+/* Gradient Classes */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+  color: white;
+}
